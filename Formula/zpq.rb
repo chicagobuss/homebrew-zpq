@@ -2,26 +2,26 @@
 require "json"
 
 class Zpq < Formula
-  desc "Fast Unix-native Parquet inspection, filtering and projection"
+  desc "Query, join and rewrite Parquet files"
   homepage "https://github.com/chicagobuss/zpq"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/chicagobuss/zpq/releases/download/v0.6.4/zpq-aarch64-macos.tar.gz"
-      sha256 "bce54020c83e58bad566b27171e0dc57f073ba665bc6d1ed60dfc16170c9e31b"
+      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.0/zpq-aarch64-macos.tar.gz"
+      sha256 "db5b3a9ad123825599aca434cca9ac9a43d775097086b2883e51055519136d67"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chicagobuss/zpq/releases/download/v0.6.4/zpq-aarch64-linux-musl.tar.gz"
-      sha256 "e0c276907e0b105982ea6e291aea03cfa212d3e668007827590fffcd36db29bd"
+      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.0/zpq-aarch64-linux-musl.tar.gz"
+      sha256 "882753cf11ce45e4fa638c681c33ea3edc77e75ea768e8522dd40a8d5a73a5b0"
     end
     on_intel do
-      url "https://github.com/chicagobuss/zpq/releases/download/v0.6.4/zpq-x86_64-linux-musl.tar.gz"
-      sha256 "13ac2463ad3ca8cbfa57cc1687e4cdc3097b07d79b7daa11a2239e988d09dda3"
+      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.0/zpq-x86_64-linux-musl.tar.gz"
+      sha256 "9f0d419b896daeafd902f8646b11cbac911ca1adf3350bd7a512c44826c52c6e"
     end
   end
 
