@@ -9,19 +9,19 @@ class Zpq < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.0/zpq-aarch64-macos.tar.gz"
-      sha256 "db5b3a9ad123825599aca434cca9ac9a43d775097086b2883e51055519136d67"
+      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.1/zpq-aarch64-macos.tar.gz"
+      sha256 "88816f640c549383472d7615071dc1f6507f7e1ea74636b861addcd97414c595"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.0/zpq-aarch64-linux-musl.tar.gz"
-      sha256 "882753cf11ce45e4fa638c681c33ea3edc77e75ea768e8522dd40a8d5a73a5b0"
+      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.1/zpq-aarch64-linux-musl.tar.gz"
+      sha256 "dc069eb17d57f9c12ab389cc0f52c5fe3283bd910068ed3835b736696a5dcd09"
     end
     on_intel do
-      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.0/zpq-x86_64-linux-musl.tar.gz"
-      sha256 "9f0d419b896daeafd902f8646b11cbac911ca1adf3350bd7a512c44826c52c6e"
+      url "https://github.com/chicagobuss/zpq/releases/download/v0.7.1/zpq-x86_64-linux-musl.tar.gz"
+      sha256 "3fcb2d3d295411265eddca3b0d23f71b179e9b53c414992ef131f0b68881314e"
     end
   end
 
